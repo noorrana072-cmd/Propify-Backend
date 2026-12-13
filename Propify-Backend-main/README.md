@@ -242,7 +242,7 @@ php artisan serve
 
 # 👩‍💻 Developed By
 
-**Zulekha Amjad**
+** Noor Fatima**
 
 Bachelor of Science in Information Technology
 
